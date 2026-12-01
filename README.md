@@ -6,7 +6,7 @@
 ---
 
 ## 📊 Progress
-**Solved:** 18
+**Solved:** 19
 **Current Streak:** 6 days  
 **Last Updated:** dec 2026
 
@@ -55,7 +55,7 @@
 - [x] number of 1 bits
 - [x] hamming distance
 - [x] power of 2
-- [ ] Extra-25
+- [x] fibonacci number
 - [ ] Extra-26
 - [ ] Extra-27
 - [ ] Extra-28
