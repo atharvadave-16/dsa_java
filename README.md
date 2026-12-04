@@ -7,7 +7,7 @@
 
 ## 📊 Progress
 **Solved:** 19
-**Current Streak:** 8 days  
+**Current Streak:** 9 days  
 **Last Updated:** dec 2026
 
 > Rule: Code daily, even if it’s only 1 problem.
