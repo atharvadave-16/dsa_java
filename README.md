@@ -6,8 +6,8 @@
 ---
 
 ## 📊 Progress
-**Solved:** 19
-**Current Streak:** 12  days  
+**Solved:** 20
+**Current Streak:** 13  days  
 **Last Updated:** dec 2026
 
 > Rule: Code daily, even if it’s only 1 problem.
@@ -56,7 +56,7 @@
 - [x] hamming distance
 - [x] power of 2
 - [x] fibonacci number
-- [ ] Extra-26
+- [x] reverse string
 - [ ] Extra-27
 - [ ] Extra-28
 - [ ] Extra-29
