@@ -57,8 +57,8 @@
 - [x] power of 2
 - [x] fibonacci number
 - [x] reverse string
-- [ ] majority element
-- [ ] Extra-28
+- [x] majority element
+- [x] two sum
 - [ ] Extra-29
 - [ ] Extra-30
 - [ ] Extra-31
