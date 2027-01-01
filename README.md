@@ -6,9 +6,9 @@
 ---
 
 ## 📊 Progress
-**Solved:** 20
+**Solved:** 21
 **Current Streak:** 1  days  
-**Last Updated:** dec 2026
+**Last Updated:**  jan 2027
 
 > Rule: Code daily, even if it’s only 1 problem.
 
@@ -57,7 +57,7 @@
 - [x] power of 2
 - [x] fibonacci number
 - [x] reverse string
-- [ ] Extra-27
+- [ ] majority element
 - [ ] Extra-28
 - [ ] Extra-29
 - [ ] Extra-30
