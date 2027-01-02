@@ -6,8 +6,8 @@
 ---
 
 ## 📊 Progress
-**Solved:** 21
-**Current Streak:** 1  days  
+**Solved:** 22
+**Current Streak:** 2  days  
 **Last Updated:**  jan 2027
 
 > Rule: Code daily, even if it’s only 1 problem.
@@ -59,7 +59,7 @@
 - [x] reverse string
 - [x] majority element
 - [x] two sum
-- [ ] Extra-29
+- [x] merge sorted array
 - [ ] Extra-30
 - [ ] Extra-31
 - [ ] Extra-32
